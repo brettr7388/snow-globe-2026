@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b1f4b">
+<title>Shake your year ❄️ 2026 snow globe</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9D%84%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<meta name="description" content="Add 3-6 photos from 2026 and get a 3D snow globe you can shake. Photos stay on your phone unless you share the link.">
+<link rel="canonical" href="https://lab-snowglobe.brettr7388.workers.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shake your year: a 2026 snow globe">
+<meta property="og:title" content="Shake your year: a 2026 snow globe">
+<meta property="og:description" content="Add 3-6 photos from 2026 and get a 3D snow globe you can shake. Photos stay on your phone unless you share the link.">
+<meta property="og:url" content="https://lab-snowglobe.brettr7388.workers.dev/">
+<meta property="og:image" content="https://lab-snowglobe.brettr7388.workers.dev/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A snow globe with photos from 2026 inside a night sky">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shake your year: a 2026 snow globe">
+<meta name="twitter:description" content="Add 3-6 photos from 2026 and get a 3D snow globe you can shake. Photos stay on your phone unless you share the link.">
+<meta name="twitter:image" content="https://lab-snowglobe.brettr7388.workers.dev/og-image.png">
+<meta name="twitter:image:alt" content="A snow globe with photos from 2026 inside a night sky">
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+
+<main id="make" class="screen">
+  <h1>🪩 Shake your year</h1>
+  <p class="lede">Add 3–6 photos from 2026. Get a snow globe you can shake.</p>
+  <div id="slots" class="slots"></div>
+  <input id="file" type="file" accept="image/*" multiple hidden>
+  <label class="field">Title <input id="title" maxlength="28" placeholder="My 2026" autocomplete="off"></label>
+  <button id="build" class="big" disabled>Build my globe</button>
+  <p class="fine">🔒 Photos are shrunk on your phone and never uploaded. They only leave if you share the link.</p>
+</main>
+
+<section id="view" class="screen" hidden>
+  <canvas id="gl"></canvas>
+  <header class="top">
+    <h2 id="gtitle"></h2>
+    <button id="sound" class="round" aria-pressed="false" aria-label="Turn music on">🔇</button>
+  </header>
+  <div id="toast" class="toast" role="status"></div>
+  <footer class="bottom">
+    <button id="motion" class="pill" hidden>📱 Tilt &amp; shake</button>
+    <div class="row">
+      <button id="shake" class="big">Shake it ❄️</button>
+      <button id="share" class="round" aria-label="Share link">🔗</button>
+    </div>
+    <div class="row small">
+      <button id="edit" class="link">✏️ Edit photos</button>
+      <button id="wipe" class="link">🗑 Delete everything</button>
+      <a id="own" class="link" href="./" hidden>✨ Make your own</a>
+    </div>
+  </footer>
+  <div id="sheet" class="sheet" hidden>
+    <div class="card">
+      <h3>Send this globe 🎁</h3>
+      <p class="fine">The photos travel inside the link, so it is long. Anyone with it can see them.</p>
+      <input id="link" readonly>
+      <div class="row">
+        <button id="copy" class="big">Copy link</button>
+        <button id="native" class="round" aria-label="Share" hidden>📤</button>
+        <button id="close" class="round" aria-label="Close">✕</button>
+      </div>
+      <p id="linkinfo" class="fine"></p>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
